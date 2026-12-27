@@ -6,7 +6,7 @@ Seit 2026 steuere ich einen Betrieb mit KI-Agenten: Claude Code und MCP über Sh
 
 ## Commerce Works
 
-Mein aktuelles Projekt: ein System für Händler, die Ware herstellen lassen oder aus dem eigenen Lager versenden. Es führt einen Auftrag vom Eingang über Zahlung, Fertigung und Versand bis zur Rechnung. Abläufe, Regeln und Freigaben kommen von mir, den Code schreiben KI-Agenten mit Claude Code.
+Mein aktuelles Projekt: ein ERP-System für Händler, die Ware herstellen lassen oder aus dem eigenen Lager versenden. Es führt einen Auftrag vom Eingang über Zahlung, Fertigung und Versand bis zur Rechnung. Abläufe, Regeln und Freigaben kommen von mir, den Code schreiben KI-Agenten mit Claude Code. Tech-Stack: PHP mit Symfony, MariaDB, TypeScript mit React, Docker.
 
 **[Klickbare Demo öffnen](https://maxschottke-spec.github.io/commerce-works-demo/)** (ohne Anmeldung, alle Daten sind erfunden)
 

@@ -8,7 +8,7 @@ Deutsche Fassung: [README.de.md](README.de.md)
 
 ## Commerce Works
 
-My current project: a system for merchants who have goods made by manufacturers or ship from their own warehouse. It takes an order from intake through payment, manufacturing and shipping to the invoice. Processes, rules and approvals are mine; AI agents write the code with Claude Code.
+My current project: an ERP system for merchants who have goods made by manufacturers or ship from their own warehouse. It takes an order from intake through payment, manufacturing and shipping to the invoice. Processes, rules and approvals are mine; AI agents write the code with Claude Code. Tech stack: PHP with Symfony, MariaDB, TypeScript with React, Docker.
 
 **[Open the clickable demo](https://maxschottke-spec.github.io/commerce-works-demo/)** (in German, no sign-in, all data is invented)
 
