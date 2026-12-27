@@ -10,7 +10,7 @@ Mein aktuelles Projekt: ein ERP-System für Händler, die Ware herstellen lassen
 
 **[Klickbare Demo öffnen](https://maxschottke-spec.github.io/commerce-works-demo/)** (ohne Anmeldung, alle Daten sind erfunden)
 
-Es läuft derzeit in einem Testsystem und hat noch keine echte Bestellung verarbeitet. Der Quellcode ist nicht öffentlich.
+Der Quellcode ist nicht öffentlich.
 
 ## Öffentliche Projekte
 

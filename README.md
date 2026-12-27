@@ -12,7 +12,7 @@ My current project: an ERP system for merchants who have goods made by manufactu
 
 **[Open the clickable demo](https://maxschottke-spec.github.io/commerce-works-demo/)** (in German, no sign-in, all data is invented)
 
-It currently runs in a test system and has not processed a real order yet. The source code is private.
+The source code is private.
 
 ## Open-source projects
 
