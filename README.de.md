@@ -4,6 +4,14 @@ Unternehmer aus Berlin. Knapp sieben Jahre Geschäftsführer einer Omnichannel-M
 
 Seit 2026 steuere ich einen Betrieb mit KI-Agenten: Claude Code und MCP über Shop, Marktplätze und Warenwirtschaft. Prozesse, Regeln, Freigaben und Abnahme liegen bei mir, den Code schreiben die Agenten.
 
+## Commerce Works
+
+Mein aktuelles Projekt: ein System für Händler, die Ware herstellen lassen oder aus dem eigenen Lager versenden. Es führt einen Auftrag vom Eingang über Zahlung, Fertigung und Versand bis zur Rechnung. Abläufe, Regeln und Freigaben kommen von mir, den Code schreiben KI-Agenten mit Claude Code.
+
+**[Klickbare Demo öffnen](https://maxschottke-spec.github.io/commerce-works-demo/)** (ohne Anmeldung, alle Daten sind erfunden)
+
+Es läuft derzeit in einem Testsystem und hat noch keine echte Bestellung verarbeitet. Der Quellcode ist nicht öffentlich.
+
 ## Öffentliche Projekte
 
 | Projekt | Was es ist |

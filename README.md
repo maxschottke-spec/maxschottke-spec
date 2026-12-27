@@ -6,6 +6,14 @@ Since 2026 I have been running a business with AI agents: Claude Code and MCP ac
 
 Deutsche Fassung: [README.de.md](README.de.md)
 
+## Commerce Works
+
+My current project: a system for merchants who have goods made by manufacturers or ship from their own warehouse. It takes an order from intake through payment, manufacturing and shipping to the invoice. Processes, rules and approvals are mine; AI agents write the code with Claude Code.
+
+**[Open the clickable demo](https://maxschottke-spec.github.io/commerce-works-demo/)** (in German, no sign-in, all data is invented)
+
+It currently runs in a test system and has not processed a real order yet. The source code is private.
+
 ## Open-source projects
 
 Three small tools that came out of that work. Each one runs without an account or an API key, and each README says what was tested and what was not.
